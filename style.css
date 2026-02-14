@@ -1,0 +1,22 @@
+.main_div1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.btn1 {
+    padding: 25px;
+    width: 100%;
+    margin-left: 30px;
+    margin-right: 30px;
+    background-color: rgb(173, 201, 247);
+    border: none;
+}
+body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body.show-background {
+      background-image: url('pic.gif');
+    }
